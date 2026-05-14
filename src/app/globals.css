@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* Design tokens — dark implicit; .light pe <html> (next-themes) */
+:root,
+html.dark {
+  color-scheme: dark;
+  --rt-canvas: #0a0a0a;
+  --rt-canvas-2: #050505;
+  --rt-elevated: #0d0d0d;
+  --rt-surface: #121212;
+  --rt-surface-2: #181818;
+  --rt-surface-inset: #0f0f0f;
+  --rt-border: #2a2a2a;
+  --rt-border-strong: #333333;
+  --rt-text: #f0ede6;
+  --rt-text-secondary: #a8a49c;
+  --rt-text-muted: #6b6b6b;
+  --rt-text-faint: #555555;
+  --rt-header-bg: rgba(10, 10, 10, 0.88);
+  --rt-input-bg: #111111;
+  --rt-input-border: #333333;
+  --rt-input-placeholder: #555555;
+  --rt-success-bg: #1a1a1a;
+  --rt-profile-card-bg: #111111;
+  /* Contrast ridicat pe cardul ICE (fundal închis) */
+  --rt-profile-body-text: #f2efe8;
+  --rt-profile-label: #b8b4ac;
+  --rt-decoration: #1a1a1a;
+  --rt-band-scrim: rgba(10, 10, 10, 0.75);
+}
+
+html.light {
+  color-scheme: light;
+  --rt-canvas: #ebe7df;
+  --rt-canvas-2: #e3dfd6;
+  --rt-elevated: #f4f1eb;
+  --rt-surface: #ffffff;
+  --rt-surface-2: #faf8f4;
+  --rt-surface-inset: #f0ece4;
+  --rt-border: #d4cfc4;
+  --rt-border-strong: #b8b3a8;
+  --rt-text: #121212;
+  --rt-text-secondary: #3d3a36;
+  --rt-text-muted: #5c5850;
+  --rt-text-faint: #7a756c;
+  --rt-header-bg: rgba(244, 241, 235, 0.92);
+  --rt-input-bg: #ffffff;
+  --rt-input-border: #c9c4ba;
+  --rt-input-placeholder: #8a857b;
+  --rt-success-bg: #e8f5e9;
+  --rt-profile-card-bg: #1a1a1a;
+  --rt-profile-body-text: #f2efe8;
+  --rt-profile-label: #b8b4ac;
+  --rt-decoration: #e0ddd6;
+  --rt-band-scrim: rgba(235, 231, 223, 0.82);
+}
+
+body {
+  background-color: var(--rt-canvas);
+  color: var(--rt-text);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
